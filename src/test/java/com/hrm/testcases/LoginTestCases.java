@@ -38,21 +38,21 @@ public class LoginTestCases extends SetUp {
 		String loginErrMsg = login.getErrorMsg();
 		Assert.assertEquals(loginErrMsg, "Invalid credentials");
 	}
-//
-//	@Test
-//	public void verifyLoginWithBlankCredentials() {
-//		LoginPage login = new LoginPage();
-//
-//		// Leave username and password blank
-//		login.clickLoginBtn();
-//
-//		String usernameErrMsg = login.getUsernameErrorMsg();
-//		String passwordErrMsg = login.getPasswordErrorMsg();
-//
-//		Assert.assertEquals(usernameErrMsg, "Required");
-//		Assert.assertEquals(passwordErrMsg, "Required");
-//	}
-//
+
+	@Test
+	public void verifyLoginWithBlankCredentials() {
+		LoginPage login = new LoginPage();
+
+		// Leave username and password blank
+		login.clickLoginBtn();
+
+		String usernameErrMsg = login.getUsernameErrorMsg();
+		String passwordErrMsg = login.getPasswordErrorMsg();
+
+		Assert.assertEquals(usernameErrMsg, "Required");
+		Assert.assertEquals(passwordErrMsg, "Required");
+	}
+
 //	@Test
 //	public void verifyLoginWithBothInvalidCredentials() {
 //
