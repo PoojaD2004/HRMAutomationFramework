@@ -41,7 +41,7 @@ public class Keyword {
 
 	public static void closeBrowser() {
 		// TODO Auto-generated method stub
-		Keyword.driver.quit();
+	    driver.quit();
 		System.out.println("Browser is closed.. ");
 	} 
 	

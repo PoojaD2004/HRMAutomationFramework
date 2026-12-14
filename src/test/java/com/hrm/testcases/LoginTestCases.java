@@ -1,7 +1,7 @@
 package com.hrm.testcases;
 
 import org.testng.Assert;
-import org.testng.annotations.Listeners;
+
 import org.testng.annotations.Test;
 
 import com.hrm.base.SetUp;
@@ -9,7 +9,7 @@ import com.hrm.pages.DashboardPage;
 import com.hrm.pages.LoginPage;
 import com.hrm.pages.ResetPasswordPage;
 
-import io.qameta.allure.testng.AllureTestNg;
+
 //@Listeners(AllureTestNg.class)
 public class LoginTestCases extends SetUp {
 
