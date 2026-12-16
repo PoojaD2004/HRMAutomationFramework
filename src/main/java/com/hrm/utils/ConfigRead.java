@@ -32,4 +32,12 @@ public class ConfigRead {
 		return ConfigRead.getValue(baseDir + filePath, "qa.login.url");
 	}
 
+	public static boolean isOnGrid() {
+		// TODO Auto-generated method stub
+		boolean b =  Boolean.parseBoolean(getValue(baseDir+filePath,"isOnGrid"));
+        System.out.println("Value ========> "+b);
+
+        return Boolean.parseBoolean(getValue(baseDir+filePath,"isOnGrid"));
+	}
+
 }

@@ -15,7 +15,9 @@ public class SetUp {
 	
 	@AfterMethod
 	public static void tearDown() {
+		
 		Keyword.closeBrowser();
+		
 	}
 	
 }
