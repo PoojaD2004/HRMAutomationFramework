@@ -26,6 +26,7 @@ public class DashboardPage {
     @FindBy(xpath = "//p[text()='Employees on Leave Today']")
     private WebElement employeesOnLeaveWidget;
 
+    
 	
 	 public DashboardPage() {
 		// TODO Auto-generated constructor stub
